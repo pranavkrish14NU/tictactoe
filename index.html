@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tic-Tac-Toe</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <noscript>This game requires JavaScript to be enabled.</noscript>
+    <main>
+      <h1>Tic-Tac-Toe</h1>
+      <section id="game-area" aria-label="Game area">
+        <div id="loading-indicator">Loading game...</div>
+        <div id="grid" role="grid" aria-label="Game grid"></div>
+      </section>
+      <section id="status-area" aria-label="Game status">
+        <p id="status-message"></p>
+      </section>
+      <button id="restart-button" type="button">Restart</button>
+    </main>
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>
